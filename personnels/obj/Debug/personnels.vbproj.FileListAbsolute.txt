@@ -1,0 +1,13 @@
+c:\users\administrator\documents\visual studio 2015\Projects\personnels\personnels\bin\Debug\personnels.exe.config
+c:\users\administrator\documents\visual studio 2015\Projects\personnels\personnels\bin\Debug\personnels.exe
+c:\users\administrator\documents\visual studio 2015\Projects\personnels\personnels\bin\Debug\personnels.pdb
+c:\users\administrator\documents\visual studio 2015\Projects\personnels\personnels\bin\Debug\personnels.xml
+c:\users\administrator\documents\visual studio 2015\Projects\personnels\personnels\obj\Debug\personnels.vbprojResolveAssemblyReference.cache
+c:\users\administrator\documents\visual studio 2015\Projects\personnels\personnels\obj\Debug\personnels.Form1.resources
+c:\users\administrator\documents\visual studio 2015\Projects\personnels\personnels\obj\Debug\personnels.Resources.resources
+c:\users\administrator\documents\visual studio 2015\Projects\personnels\personnels\obj\Debug\personnels.vbproj.GenerateResource.Cache
+c:\users\administrator\documents\visual studio 2015\Projects\personnels\personnels\obj\Debug\personnels.exe
+c:\users\administrator\documents\visual studio 2015\Projects\personnels\personnels\obj\Debug\personnels.xml
+c:\users\administrator\documents\visual studio 2015\Projects\personnels\personnels\obj\Debug\personnels.pdb
+c:\users\administrator\documents\visual studio 2015\Projects\personnels\personnels\obj\Debug\personnels.Form2.resources
+C:\Users\Administrator\documents\visual studio 2015\Projects\personnels\personnels\obj\Debug\personnels.Form3.resources
